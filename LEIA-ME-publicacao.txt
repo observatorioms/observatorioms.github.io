@@ -1,0 +1,1 @@
+Publique todos os arquivos desta pasta na raiz do repositório GitHub. Settings > Pages > Deploy from a branch > main > / (root) > Save. Malha UF 2025 simplificada a partir do arquivo oficial enviado. Malha municipal original recebida, não incorporada nesta versão pois a POF fornecida é estadual.
