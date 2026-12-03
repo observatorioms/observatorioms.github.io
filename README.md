@@ -1,3 +1,7 @@
+# Observatório 2.3
+
+Atualização: banner da home, cartões compactos, rodapé e zoom de gráficos. Base 2.1 + cartogramas 2.2 preservados.
+
 # Observatório de Indicadores 2.0
 Projeto pessoal independente de Igor Andrade. Não é canal oficial do IBGE.
 
