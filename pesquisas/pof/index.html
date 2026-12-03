@@ -1,4 +1,19 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Observatório | POF</title><link rel="stylesheet" href="../../assets/estilo.css"></head><body data-base="../../" data-research="pof">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Observatório | POF</title><link rel="stylesheet" href="../../assets/estilo.css"><style>
+body[data-research="pof"] .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+body[data-research="pof"] #rank .bar{display:grid;grid-template-columns:minmax(115px,145px) minmax(45px,1fr) minmax(95px,max-content);gap:8px;align-items:center;margin:6px 0;cursor:pointer;font-size:12px}
+body[data-research="pof"] #rank .bar>span:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+body[data-research="pof"] #rank .track{background:#edf2f7;border-radius:4px;height:16px;position:relative;overflow:hidden}
+body[data-research="pof"] #rank .fill{position:absolute;top:0;height:100%;border-radius:4px;background:#0d9488}
+body[data-research="pof"] #rank .selected .fill{background:#f59e0b}
+body[data-research="pof"] #rank .selected{font-weight:700}
+body[data-research="pof"] #rank .bar:hover{background:#f0fdfa}
+body[data-research="pof"] #rank .bar:focus-visible{outline:2px solid #087f79}
+body[data-research="pof"] #map,body[data-research="pof"] #compareChart{width:100%;height:auto;display:block}
+body[data-research="pof"] .tools select{width:auto}
+body[data-research="pof"] .swatch{display:inline-block;width:14px;height:12px;margin-right:4px}
+@media(max-width:800px){body[data-research="pof"] .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:450px){body[data-research="pof"] #rank .bar{grid-template-columns:minmax(85px,105px) minmax(25px,1fr) minmax(80px,max-content);font-size:11px;gap:5px}}
+</style></head><body data-base="../../" data-research="pof">
 <div class="hero research-hero pof-hero">
   <div class="hero-shell">
     <div>
@@ -20,7 +35,7 @@
   </div>
 </div>
 <main>
-<section class="panel"><div class="controls"><div><label>Pesquisa</label><select id="research"></select></div><div><label>Tabela / medida</label><select id="tab"></select></div><div><label>Indicador / rubrica</label><select id="item"></select></div><div><label>Classe ou medida</label><select id="column"></select></div><div><label>Grande região</label><select id="region"></select></div><div><label>UF em destaque</label><select id="uf"></select></div><div class="wide"><label>Buscar rubrica</label><input id="search" placeholder="Ex.: alimentação"></div><p id="tableHelp" class="muted wide" style="margin:0"></p></div></section>
+<section class="panel"><div class="controls"><div><label>Tabela / medida</label><select id="tab"></select></div><div><label>Indicador / rubrica</label><select id="item"></select></div><div><label>Classe ou medida</label><select id="column"></select></div><div><label>Grande região</label><select id="region"></select></div><div><label>UF em destaque</label><select id="uf"></select></div><div class="wide"><label>Buscar rubrica</label><input id="search" placeholder="Ex.: alimentação"></div><p id="tableHelp" class="muted wide" style="margin:0"></p></div></section>
 <div class="stats" id="stats"></div>
 <div class="split">
   <section class="panel"><h2>Ranking das UFs</h2><div class="muted">Clique em uma UF para destacar seu perfil.</div><div id="rank"></div></section>
@@ -30,4 +45,4 @@
 <section class="panel"><div class="tools" style="justify-content:space-between"><h2>Tabela comparativa detalhada</h2><button id="csv">Exportar CSV</button></div><div class="scroll"><table id="table"></table></div></section>
 <section class="panel"><h2>Fonte e notas metodológicas</h2><footer id="notes"></footer></section>
 </main>
-<script src="pof-data.js"></script><script src="malha-uf.js"></script><script src="../../assets/graficos.js"></script><script src="app.js"></script><script src="../../assets/catalogo.js"></script><script src="../../assets/navegacao.js"></script></body></html>
+<script src="pof-data.js"></script><script src="malha-uf.js"></script><script src="../../assets/graficos.js"></script><script src="app.js?v=2.10.1"></script><script src="../../assets/catalogo.js"></script><script src="../../assets/navegacao.js"></script></body></html>
