@@ -1,0 +1,72 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Observatório | SIS</title><link rel="stylesheet" href="../../assets/estilo.css"></head><body data-base="../../" data-research="sis">
+<div class="research-hero sis-hero">
+  <div class="hero-shell">
+    <div>
+      <div class="eyebrow">Início / Pesquisas / SIS</div>
+      <h1>Síntese de Indicadores Sociais</h1>
+      <p class="sub">Estudos e Pesquisas · Informação demográfica e socioeconômica nº 60. Uma análise das condições de vida da população brasileira. Nesta página, o plano tabular foi organizado para separar claramente tabelas apenas do Brasil e tabelas com recorte geográfico.</p>
+      <div class="tag-row"><span>Fontes oficiais do IBGE</span><span>Brasil e recortes geográficos</span><span>Explorador tabular temático</span></div>
+    </div>
+    <div class="research-art">
+      <div class="art-card family-mark">
+        <svg viewBox="0 0 420 240" fill="none" stroke="#e97f0d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="88" cy="52" r="22"/><circle cx="152" cy="40" r="18"/><circle cx="220" cy="48" r="22"/><circle cx="274" cy="64" r="16"/><circle cx="330" cy="94" r="15"/>
+          <path d="M50 136c6-26 21-43 39-43s33 17 39 43"/>
+          <path d="M116 126c6-25 17-40 35-40 19 0 32 15 39 43"/>
+          <path d="M184 136c6-24 21-37 37-37 17 0 30 12 37 37"/>
+          <path d="M260 140c5-19 15-31 28-31 13 0 24 12 28 31"/>
+          <path d="M332 110v62"/><path d="M306 172h49"/>
+          <path d="M20 188h380"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+  <section class="panel">
+    <div class="controls">
+      <div><label for="section">Tema</label><select id="section"></select></div>
+      <div><label for="scope">Abrangência</label><select id="scope"><option value="all">Todas as tabelas</option><option value="BR">Somente Brasil</option><option value="Geo">Com recorte geográfico</option></select></div>
+      <div class="wide"><label for="searchTable">Buscar tabela</label><input id="searchTable" placeholder="Ex.: fecundidade, rendimento, analfabetismo"></div>
+      <div class="wide"><label for="table">Tabela</label><select id="table"></select></div>
+      <div><label for="year">Ano</label><select id="year"></select></div>
+      <div><label for="metric">Indicador / coluna numérica</label><select id="metric"></select></div>
+      <div><label for="geoLevel">Nível territorial</label><select id="geoLevel"><option value="Todos">Todos</option><option value="Brasil">Brasil</option><option value="Grande Região">Grandes regiões</option><option value="UF">Unidades da Federação</option><option value="Município/Capital">Municípios / capitais</option></select></div>
+      <div><label for="rowSearch">Buscar linha</label><input id="rowSearch" placeholder="Ex.: Mato Grosso do Sul"></div>
+    </div>
+    <p id="tableInfo" class="compact-note"></p>
+  </section>
+
+  <section class="panel"><div class="kpis" id="kpis"></div></section>
+
+  <div class="split">
+    <section class="panel chart-panel">
+      <h2>Visualização da tabela</h2>
+      <p class="muted" id="chartDesc"></p>
+      <svg id="sisChart" viewBox="0 0 1100 620" xmlns="http://www.w3.org/2000/svg"></svg>
+    </section>
+    <section class="panel">
+      <h2>Comparação territorial</h2>
+      <p class="muted" id="compareDesc">Disponível para tabelas com recorte geográfico.</p>
+      <div id="compareControls" class="compare-grid"></div>
+      <div id="compareBars"></div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <div class="tools" style="justify-content:space-between"><h2>Tabela estruturada</h2><button id="csv">Exportar CSV</button></div>
+    <div class="scroll"><table id="structuredTable" class="raw-compact"></table></div>
+  </section>
+
+  <section class="panel">
+    <h2>Notas da pesquisa</h2>
+    <p>As tabelas da SIS foram convertidas para um formato exploratório. O painel distingue, de forma explícita, as tabelas somente do Brasil e as tabelas com recorte geográfico. Nas tabelas geográficas, o nível territorial disponível depende da própria tabela: algumas trazem Brasil, Grandes Regiões, UFs e municípios das capitais; outras apresentam apenas parte desses recortes.</p>
+    <p class="muted">Fonte utilizada nesta versão: plano tabular em planilhas XLSX da SIS 2026, enviado para o projeto, e publicação “Síntese de Indicadores Sociais — Uma análise das condições de vida da população brasileira”.</p>
+  </section>
+</main>
+<script src="../../assets/catalogo.js"></script>
+<script src="../../assets/navegacao.js?v=2.11"></script>
+<script src="../../assets/graficos.js"></script>
+<script src="sis-data.data.js"></script>
+<script src="app.js"></script>
+</body></html>
